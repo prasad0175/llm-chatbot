@@ -8,6 +8,8 @@ Features
 - Local LLM Integration: Communicates with the locally running LLM g ollama
 - Conversation Memory: Maintains a conversation history during a session
 - Context Awareness: uses previous meesages to answer followup questions.
+- Error handling: Handles connection errors
+- Delete conversation memory: /clear option helps to clear the conversation memory
 - Exit command : Allows users to  terminate the chatbot using exit.
 
 
